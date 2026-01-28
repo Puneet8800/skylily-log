@@ -1,0 +1,1 @@
+{"name":"skylily-log","version":"1.0.0","type":"module","main":"dist/index.js","bin":{"sky-log":"dist/index.js"},"scripts":{"build":"tsc"},"license":"MIT","devDependencies":{"typescript":"^5.3.0","@types/node":"^20.0.0"}}
